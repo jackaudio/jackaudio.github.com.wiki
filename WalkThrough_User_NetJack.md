@@ -163,5 +163,5 @@ alsa_in and alsa_out also got better.
 
 jackd -d net means: jackd should use the network interface as the soundcard and not alsa. So you will not see the soundcard of the slave in
 your jackd patchbay.
-If you want to access the soundcard of the slave machine: Thats what `alsa_in` and `alsa_out` are for, see [WalkThrough_User_AlsaInOut].
+If you want to access the soundcard of the slave machine: Thats what `alsa_in` and `alsa_out` are for, see [[WalkThrough_User_AlsaInOut]].
 
